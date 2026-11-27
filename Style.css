@@ -31,6 +31,9 @@ body {
 }
 
 .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     background: linear-gradient(90deg, #160d29 0%, #241342 100%);
     border-bottom: 1px solid rgba(192, 132, 252, 0.25);
     padding: 12px 32px;
