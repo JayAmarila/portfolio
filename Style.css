@@ -61,37 +61,22 @@ body {
 }
 
 .main-layout {
-    min-height: calc(100vh - 80px);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    padding: 32px 48px;
+    padding: 40px 48px 64px;
 }
 
-.left-side {
-    flex: 1;
+.intro-section {
+    max-width: 680px;
+    margin-bottom: 40px;
 }
 
-.hero-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.hero-text {
-    max-width: 520px;
-}
-
-.hero-text h1 {
+.intro-section h1 {
     font-size: 40px;
     line-height: 1.2;
-    margin: 0 0 14px;
+    margin: 0 0 12px;
     color: #ffffff;
 }
 
-.hero-text h1 span {
+.intro-section h1 span {
     color: #c084fc;
 }
 
@@ -102,19 +87,8 @@ body {
     margin: 0;
 }
 
-.btn {
-    padding: 11px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 15px;
-    text-align: center;
-    transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
-}
-
 .languages-section {
     width: 100%;
-    max-width: 460px;
-    flex-shrink: 0;
 }
 
 .languages-heading {
@@ -122,13 +96,13 @@ body {
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: #c084fc;
-    margin: 0 0 16px;
+    margin: 0 0 18px;
 }
 
 .languages-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
 }
 
 .lang-card {
@@ -136,18 +110,19 @@ body {
     border: 1px solid rgba(192, 132, 252, 0.3);
     border-left: 3px solid #a855f7;
     border-radius: 8px;
-    padding: 12px 16px;
-    transition: border-color 0.2s ease, background-color 0.2s ease;
+    padding: 16px 18px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .lang-card:hover {
     border-color: #d8b4fe;
     background-color: rgba(46, 26, 84, 0.6);
+    transform: translateY(-2px);
 }
 
 .lang-card h3 {
-    font-size: 16px;
-    margin: 0 0 4px;
+    font-size: 17px;
+    margin: 0 0 6px;
     color: #ffffff;
 }
 
@@ -435,13 +410,6 @@ body {
     margin: 0;
 }
 
-@media (max-width: 1100px) {
-    .hero-row {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
 @media (max-width: 900px) {
     .navbar {
         padding: 10px 16px;
@@ -464,12 +432,17 @@ body {
     }
 
     .main-layout {
-        flex-direction: column;
-        align-items: stretch;
-        padding: 24px;
+        padding: 28px 24px 40px;
     }
 
-    .languages-section,
+    .intro-section h1 {
+        font-size: 32px;
+    }
+
+    .languages-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .about-left,
     .about-right,
     .contact-cards {
@@ -514,6 +487,7 @@ body {
         border-radius: 6px;
     }
 
+    .languages-list,
     .info-grid {
         grid-template-columns: 1fr;
     }
